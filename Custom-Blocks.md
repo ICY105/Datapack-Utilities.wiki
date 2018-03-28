@@ -1,2 +1,2 @@
 ## Player Heads
-Create a `du` datapack directory and add the function tag `du:place_head` with any functions you want to execute. This function tag is executed at any player head the person places. From there, you can test for the player head's owner id, and create custom block appropriately.
+Create a `du` datapack directory and add the function tag `du:place_head` with any functions you want to execute. This function tag is executed at any player head the person places. From there, you can test for the player head's owner id, and create a custom block appropriately.
