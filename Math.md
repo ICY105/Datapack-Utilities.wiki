@@ -1,0 +1,30 @@
+Math functions are called with `du:math/<function>`. Arguments are passed using `in_<x> du_data` and `out_<x> du_data` scores.
+
+### pow
+
+in_0: Number to raise to a power
+
+in_1: Power to raise the number to
+
+out_0: in_0^in_1
+
+### abs
+
+in_0: Number to perform function on
+
+out_0: | in_0 |
+
+### random
+
+in_0: Generates up to this number
+
+out_0: random number between `0-in_0`.
+
+
+### mod
+
+in_0: number to divide
+
+in_1: divisor
+
+out_0: in_0 % in_1
