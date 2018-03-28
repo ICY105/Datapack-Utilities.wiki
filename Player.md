@@ -1,10 +1,10 @@
 The player will receive these tags respectively:
 
-`du_sneaking` whenever the player is sneaking.
+`du_sneaking`: whenever the player is sneaking.
 
-`du_jumping` whenever the player jumps.
+`du_jumping`: whenever the player jumps.
 
-`du_moving` whenever the player is currently moving.
+`du_moving`: whenever the player is currently moving.
 
 Unique Player Ids:
 
