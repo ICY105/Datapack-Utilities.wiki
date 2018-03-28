@@ -1,3 +1,5 @@
+### Actions
+
 The player will receive these tags respectively:
 
 `du_sneaking`: whenever the player is sneaking.
@@ -6,6 +8,6 @@ The player will receive these tags respectively:
 
 `du_moving`: whenever the player is currently moving.
 
-Unique Player Ids:
+### Unique Player Ids:
 
 Every player has a unique scoreboard id on the objective `du_has_id`.
