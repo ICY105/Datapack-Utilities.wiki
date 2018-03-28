@@ -1,0 +1,2 @@
+## Chunk Based
+Create a `du` datapack directory and add the function tag `du:chunk_gen` with any functions you want to execute. This function tag is executed at the bottom corner of a chunk that is being generated.
