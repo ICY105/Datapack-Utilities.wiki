@@ -20,6 +20,16 @@ in_0: Generates up to this number
 
 out_0: random number between `0-in_0`.
 
+### random_seeded
+Allows use of custom seeds. You will need to keep track of the custom seed manually.
+
+in_0: Generates up to this number
+
+in_1: seed
+
+out_0: random number between `0-in_0`.
+
+out_1: need seed
 
 ### mod
 
