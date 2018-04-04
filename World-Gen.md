@@ -1,2 +1,2 @@
 ## Chunk Based
-First, run the command `scoreboard players set worldgen du_data 1`. Then, create a `du` datapack directory and add the function tag `du:chunk_gen` with any functions you want to execute. This function tag is executed at the bottom corner of a chunk that is being generated.
+First, run the command `scoreboard players set worldgen du_data 1`. Then, create a `du` datapack directory and add the function tags `du:chunk_gen`, `du:chunk_gen_nether`, or `du:chunk_gen_end` for each dimension respectively. Add any functions you want to execute to these function tags. This function tag is executed at the bottom corner of the chunk that is being generated.
