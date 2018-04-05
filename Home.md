@@ -1,3 +1,7 @@
 Welcome to the Datapack-Utilities wiki!
 
-Need help? Join the discord server: https://discord.gg/6uJ4eJH
+## Change-log
+
+#### 1.1.0:
+* Some optimizations, should cause about 40% less passive lag
+* Added `get_entity_item_count`, `get_entity_item_damage`, `get_block_item_count`, and `get_block_item_damage` for getting information from inventories.
