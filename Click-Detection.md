@@ -7,3 +7,5 @@ Imperfect detection. Can miss when the player is moving very fast.
 2b:
 
 ~~Perfect detection, but produces a noticeable flicker on the player's screen. If your making a custom map with a resource pack, this can be overcome by removing the texture for the nitwit villager.~~
+
+Appears to not work in multiplayer for some people, but does work for others. Probably a Minecraft bug, but is being investigated.
