@@ -10,4 +10,4 @@ The player will receive these tags respectively:
 
 ### Unique Player Ids:
 
-Every player has a unique scoreboard id on the objective `du_has_id`.
+Every player has a unique scoreboard id on the objective `du_uuid`.
