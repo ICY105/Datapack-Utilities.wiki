@@ -1,5 +1,5 @@
 To enable custom durability, an item needs 3 NBT tags- `Unbreakable:1b`, `du_durability:1b`, and a custom attribute modifier. Example:
-* `give @p minecraft:golden_sword{du_durability:1b,Unbreakable:1b,AttributeModifiers:[{AttributeName:"generic.damage",Name:"generic.damage",Amount:10,Operation:0,UUIDLeast:12345,UUIDMost:12345,Slot:"mainhand"}]}`
+* `give @p minecraft:golden_sword{du_durability:1b,Unbreakable:1b,AttributeModifiers:[{AttributeName:"du.durability",Name:"du.durability",Amount:10,Operation:0,UUIDLeast:12345,UUIDMost:12345,Slot:"mainhand"}]}`
 
 The attribute holds the following information:
 * The first attribute in the list is the one used for durability, so more attributes can (and usually will need to be) specified.
