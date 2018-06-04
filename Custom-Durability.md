@@ -5,4 +5,4 @@ The attribute holds the following information:
 * The first attribute in the list is the one used for durability, so more attributes can (and usually will need to be) specified.
 * `AttributeName`/`Name`: what it is called. Custom names can be localized in a resourcepack to have custom names. Also controls which attribute it modifies if set to one of the vanilla attributes.
 * Amount: Durability remaining. This can be anything > 0.
-* Slot: displays a slot type. Recommended to be the slot associated with the tools time.
+* Slot: displays a slot type. Recommended to be the slot associated with the tools type.
