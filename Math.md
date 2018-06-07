@@ -29,7 +29,7 @@ in_1: seed
 
 out_0: random number between `0-in_0`.
 
-out_1: need seed
+out_1: new seed
 
 #### du:math/mod
 
