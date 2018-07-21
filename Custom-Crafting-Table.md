@@ -6,7 +6,7 @@ The Datapack Utils custom crafting table API has a few advantages over others of
 ## How to Set Up a Custom Table
 Datapack utils does not add its own table block- mostly because it doesn't have a resourcepack. In order to create one, summon an entity with the tag `du_crafter` at the location of a trapped chest. You can modify this entity however you like, for example having it wear a custom model. You can also modify the trapped chest. Any slots not used for crafting will be filled with gray stained glass panes, however you can change these items to whatever you like, for example if you want to set up a custom GUI.
 
-The next step is to create the function tag `du:recipes` and add your recipe function(s) to it. Note: do to this implementation, any table that extends this API will be able to craft all recipes added by all datapacks that also extends this API.
+The next step is to create the function tag `du:recipes` and add your recipe function(s) to it. Note: do to this implementation, any table that extends this API will be able to craft all recipes added by all datapacks that also extends this API, so try to make unique recipes to avoid conflicts.
 
 Creating recipes is roughly the same as dropper based crafting with a one key differences: leave out the `Count` NBT tag, and instead use provided scoreboard values for checking count when needed. If the check is successful, replaceitem your output in slot 16.
 
