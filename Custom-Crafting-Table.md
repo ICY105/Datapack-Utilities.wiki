@@ -30,6 +30,7 @@ replaceitem block ~ ~ ~ container.16 minecraft:armor_stand 2
 scoreboard players set out_3 du_data 2
 scoreboard players set out_5 du_data 2```
 
+
 Bellow are the scoreboard/item slot numbers. Scoreboard numbers are for interacting with scoreboard variables, for example the first slot is `in_0`. The item slot number is for making recipes, for example the fist slot is `{Slot:2b,id:"minecraft:stick"}`
 
 ![layout](https://i.imgur.com/b5xNXn6.png)
