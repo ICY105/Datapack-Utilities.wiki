@@ -2,6 +2,9 @@ Welcome to the Datapack-Utilities wiki!
 
 ## Change-log
 
+#### 1.3.0
+* New advanced custom crafting table
+
 #### 1.2.0
 * New custom durability system
 
