@@ -9,5 +9,7 @@ The attribute holds the following information:
 
 ### Manually Damage Tool
 
-```/function du:player/damage_held_item
-in_0 du_data: Amount to damage item.```
+```
+/function du:player/damage_held_item
+in_0 du_data: Amount to damage item.
+```
