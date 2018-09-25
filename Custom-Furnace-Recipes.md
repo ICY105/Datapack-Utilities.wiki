@@ -7,4 +7,4 @@ Then, extend the function tag `#du:furnace_recipes` with a recipe function. Use 
 Note that this system only supports custom items with the special tag, and currently cannot be used to add recipes for other items (i.e. normal minecraft tools). This is to prevent lag, and will most likely not change.
 
 ### Using API on a Custom Furnace
-If you have a custom furnace (for example, the Electric Furnace from Mechanziation), then give it the tag `du_furnace`. Not 100% guaranteed to work, but it should be able to use the custom recipes.
+If you have a custom furnace (for example, the Electric Furnace from Mechanziation), then give the marker entity the tag `du_furnace`. Not 100% guaranteed to work, but it should be able to use the custom recipes.
