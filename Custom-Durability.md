@@ -13,3 +13,10 @@ The attribute holds the following information:
 /function du:player/damage_held_item
 in_0 du_data: Amount to damage item.
 ```
+
+# 1.14 Format
+
+To enable custom durability, give the item this NBT tag: `du_dur:{dur:#,max_dur:#,item_dur:#}`
+* `dur`: the current durability of the item. This should start the same as max_dur.
+* `max_dur`: the maximum durability of the item.
+* `item_dur`: The normal durability of the item- i.e. set this to 1512 if you are adding custom durability to a diamond tool. If the item does not have durability, set this to 0.
