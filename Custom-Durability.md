@@ -20,3 +20,7 @@ To enable custom durability, give the item this NBT tag: `du_dur:{enabled:1b,max
 * `enabled`: If item should use custom durability.
 
 * `max_dur`: the maximum durability of the item.
+
+Notes:
+* The new format uses the durability bar to display durability.
+* For unbreakable items, or items that do not have durability, lore is used.
