@@ -9,7 +9,7 @@ Base has the following timer scores:
 
 These are 2, 10, 20, and 100 tick timers respectively. You can check there scores with `execute if score timer_x du_data matches y`.
 
-#1.14 Features
+## 1.14 Features
 
 DU has a static loaded region with a shulker box, sign, and jukebox at the following location:
 * Jukebox: -29999999 0 1600. Used for storing permanent data on the Jukebox's item. To use, insert a namespace NBT tag onto the item's tag- ie. `data modify block -29999999 0 1600 RecordItem.tag.<namespace> set value {}`. You can then add any data you want inside that NBT tag. Avoid editing DU's or other datapacks data.
