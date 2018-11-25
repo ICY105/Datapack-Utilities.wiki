@@ -5,7 +5,7 @@ The world gen API does not generate anything for you. Instead it runs the provid
 
 The generator runs in a 5x5 chunk area around the player. Therefor, this generator works best for underground or small surface decorations.
 
-## 1.14
+## 1.14 Features
 
 ### Get Biome ID
 
