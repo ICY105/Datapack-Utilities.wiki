@@ -36,11 +36,11 @@ scoreboard players set in_6 du_data 0
 #Call Registry Function
 function du:world/registry/register_ore
 #Save returned registry ID. This function returns -1 if registering failed.
-scoreboard players operation <fake player> <obj> = out_0 du_data
+scoreboard players operation <my_ore_id> <obj> = out_0 du_data
 
 #Modify registry entry with Biome list, if needed. Supports up to 24 biome IDs.
 #If you do not need to whitelist/blacklist biomes, delete this line.
-data modify block -29999999 0 1600 RecordItem.tag.du.ore_reg_overworld[0] merge value {biomes:[1],isBlacklist:0b}
+execute if score <my_ore_id> <obj> matches 1.. run data modify block -29999999 0 1600 RecordItem.tag.du.ore_reg_overworld[0] merge value {biomes:[1],isBlacklist:0b}
 ```
 
 After registering the ore (which DU uses to figure out where to generate the ore), you need to tell DU what to generate. Add a function to function tag `#du:world/ore_gen_<dimension>`. Then, when the score `in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = in_0 du_data run setblock ~ ~ ~ obsidian`.
