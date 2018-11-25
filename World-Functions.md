@@ -16,6 +16,9 @@ The generator runs in a 5x5 chunk area around the player. Therefor, this generat
 Here is example code for registering an ore. This function should be run from the `#du:post_init` function tag to ensure it runs after DU has set up the ore registry system.
 
 ```
+# Tell DU to enable world gen
+scoreboard players set worldgen du_data 1
+
 ## All of these scores need to be set within the specified ranges.
 
 #min Y elevation [1,255]
