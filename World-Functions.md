@@ -13,7 +13,7 @@ The generator runs in a 5x5 chunk area around the player. Therefor, this generat
 
 ### Ore Registry
 
-Here is example code for registering an ore. This function should be run from the `#du:post_init` function tag to ensure it runs after DU has set up the ore registry system.
+Here is example code for registering an ore. Copy/paste this for each ore you want to generate. These commands should be run from the `#du:post_init` function tag to ensure it runs after DU has set up the ore registry system.
 
 ```
 # Tell DU to enable world gen
@@ -23,15 +23,15 @@ scoreboard players set worldgen du_data 1
 
 #min Y elevation [1,255]
 scoreboard players set in_0 du_data 1
-#max Y elevation [1,255]
+#max Y elevation [1,255] (needs to be equal or larger than min y elevation)
 scoreboard players set in_1 du_data 64
 #min number of veins [1,32]
 scoreboard players set in_2 du_data 8
-#max number of veins [1,32]
+#max number of veins [1,32] (needs to be equal or larger than min veins)
 scoreboard players set in_3 du_data 8
-#minores per vein [1,16]
+#min ores per vein [1,16]
 scoreboard players set in_4 du_data 2
-#max ores per vein [1,16]
+#max ores per vein [1,16] (needs to be equal or larger than min ores)
 scoreboard players set in_5 du_data 4
 #Dimension id [-1,1]
 scoreboard players set in_6 du_data 0
