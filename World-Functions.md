@@ -11,12 +11,12 @@ The generator runs in a 5x5 chunk area around the player. Therefor, this generat
 
 `function du:world/get_biome_id` returns the biome ID at the current position on `out_0 du_data`.
 
-### Ore Registry
+### Ore Registry & Generation
 
 Here is example code for registering an ore. Copy/paste this for each ore you want to generate. These commands should be run from the `#du:post_init` function tag to ensure it runs after DU has set up the ore registry system.
 
 ```
-# Tell DU to enable world gen
+# Tell DU to enable world gen (you only need this command once).
 scoreboard players set worldgen du_data 1
 
 ## All of these scores need to be set within the specified ranges.
@@ -43,7 +43,38 @@ scoreboard players operation <my_ore_id> <obj> = out_0 du_data
 
 #Modify registry entry with Biome list, if needed. Supports up to 24 biome IDs.
 #If you do not need to whitelist/blacklist biomes, delete this line.
-execute if score <my_ore_id> <obj> matches 1.. run data modify block -29999999 0 1600 RecordItem.tag.du.ore_reg_overworld[0] merge value {biomes:[0,1,2,3],isBlacklist:0b}
+execute if score <my_ore_id> <obj> matches 1.. run data modify block -29999999 0 1600 RecordItem.tag.du.ore_reg_<dimension>[0] merge value {biomes:[0,1,2,3],isBlacklist:0b}
 ```
 
 After registering the ore (which DU uses to figure out where to generate the ore), you need to tell DU what to generate. Add a function to function tag `#du:world/ore_gen_<dimension>`. Then, when the score `in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = in_0 du_data run setblock ~ ~ ~ obsidian`.
+
+### Structure Registry & Generation
+
+Here is example code for registering a structure. Copy/paste this for each structureyou want to generate. These commands should be run from the `#du:post_init` function tag to ensure it runs after DU has set up the structure registry system
+
+```
+# Tell DU to enable world gen (you only need this command once).
+scoreboard players set worldgen du_data 1
+
+## All of these scores need to be set within the specified ranges.
+
+#[0,2]: Size of structure. 0 = small (less than 16x16), 1 = medium (less than 32x32), 2 = large (any other size). This setting also affects rarity.
+scoreboard players set in_0 du_data 0
+#[1,1000]: Generation weight. When total weight < 1000 for all possible structures, this is the percent chance it will generate. Otherwise it is weight/total weight (Gen chance will always be =< specified weight).
+scoreboard players set in_1 du_data 1000
+#[0,1]: Ignore placement restrictions. Useful if you want to generate somewhere other than the surface (ie. ocean, under ground, sky, etc.)
+scoreboard players set in_2 du_data 0
+#[-1,1]: dimension ID
+scoreboard players set in_3 du_data 0
+
+#call registry function
+function du:world/registry/register_struct
+#save returned registry ID
+scoreboard players operation <my_struct_id> <obj> = out_0 du_data
+
+#Modify registry entry with Biome list, if needed. Supports up to 24 biome IDs.
+#If you do not need to whitelist/blacklist biomes, delete this line.
+execute if score <my_struct_id> <obj> matches 1.. run data modify block -29999999 0 1600 RecordItem.tag.du.struct_reg_<dimension>[0] merge value {biomes:[0,1,2,3],isBlacklist:0b}
+```
+
+After registering the structure, add a function to function tag `#du:world/struct_gen_<dimension>`. Then, when the score `in_0 du_data` equals the saved reg ID for the custom structure, spawn the structure. Example: `execute if score <my_ore_id> <obj> = in_0 du_data run setblock ~ ~ ~ structure_block{<nbt>}`.
