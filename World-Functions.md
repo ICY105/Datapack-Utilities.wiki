@@ -58,7 +58,7 @@ scoreboard players set worldgen du_data 1
 
 ## All of these scores need to be set within the specified ranges.
 
-#[0,2]: Size of structure. 0 = small (less than 16x16), 1 = medium (less than 32x32), 2 = large (any other size). This setting also affects rarity.
+#[0,2]: Size of structure. 0 = small (less than 16x16), 1 = medium (less than 32x32), 2 = large (any other size). This setting affects rarity- small: 1/9 chunks, medium: 1/108 chunks, large: 1/432 chunks.
 scoreboard players set in_0 du_data 0
 #[1,1000]: Generation weight. When total weight < 1000 for all possible structures, this is the percent chance it will generate. Otherwise it is weight/total weight (Gen chance will always be =< specified weight).
 scoreboard players set in_1 du_data 1000
