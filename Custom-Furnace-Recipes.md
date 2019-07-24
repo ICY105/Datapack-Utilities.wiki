@@ -1,6 +1,6 @@
 Give the item the nbt tag `du_smelt_id:X`, where X is a unique integer. Best to make it arbitrarily high to avoid conflicts.
 
-Then, extend the function tag `#du:furnace_recipes/#du:smoker_recipes/#du:blast_furnace_recipes` with your recipe function (You can add the same function to muiltiple tags if you want it to run for muiltiple furnace types). Copy this line of code for each recipe in the function:
+Then, extend the function tag `#du:furnace_recipes/#du:smoker_recipes/#du:blast_furnace_recipes` with your recipe function(s) (You can add the same function to multiple tags if you want it to run for multiple furnace types). Copy this line of code for each recipe in the function:
 
 `execute if score in_0 du_data matches <item smelt id> run replaceitem block ~ ~ ~ container.2 <output>{<nbt>}`
 
