@@ -1,4 +1,5 @@
 # Datapack Utils
+* [Home](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki)
 * [Base](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Base)
 * [Extra Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Extra-Tags)
 
