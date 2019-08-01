@@ -2,7 +2,7 @@ Here is example code for registering an ore. Copy/paste this for each ore you wa
 
 ```
 ## Tell DU to enable world gen (you only need this command once).
-`scoreboard players set worldgen du_data 1`
+scoreboard players set worldgen du_data 1
 
 ## All of these scores need to be set within the specified ranges.
 
