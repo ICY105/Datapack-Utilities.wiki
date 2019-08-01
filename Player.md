@@ -12,8 +12,6 @@ The player will receive these tags respectively:
 
 Every player has a unique scoreboard id on the objective `du_uuid`. This is derived from the player's UUID and is guaranteed to not change.
 
-# 1.14
-
 ### Player Data Backup
 
 Can be used to backup data to DU's jukebox. Mostly used for scoreboard data to work around corruption, but any data can be stored. Data is saved every 5 seconds, and loaded when the player connects to the server. To use, extend the functions tags `#du:player/load_data` and `#du:player/save_data`. Use the following commands in the respective functions to save/load data:
