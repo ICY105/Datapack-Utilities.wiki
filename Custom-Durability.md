@@ -1,4 +1,4 @@
-## 1.14 Format
+## Custom Durability
 
 To enable custom durability, give the item this NBT tag: `du_dur:{enabled:1b,max_dur:#}`
 * `enabled`: If item should use custom durability.
