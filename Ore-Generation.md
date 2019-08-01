@@ -1,10 +1,11 @@
 Here is example code for registering an ore. Copy/paste this for each ore you want to generate. These commands should be run from the `#du:post_init` function tag to ensure it runs after DU has set up the ore registry system.
 
-# Tell DU to enable world gen (you only need this command once).
+```
+## Tell DU to enable world gen (you only need this command once).
 `scoreboard players set worldgen du_data 1`
 
 ## All of these scores need to be set within the specified ranges.
-```
+
 #min Y elevation [1,255]
 scoreboard players set in_0 du_data 1
 #max Y elevation [1,255] (needs to be equal or larger than min y elevation)
