@@ -10,6 +10,7 @@
 * [Player Data](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Player)
 * [Click Detection](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Click-Detection)
 * [Custom Durability](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Durability)
+* [Damage Player](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Damage-Player)
 
 ## World
 * [World Data](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/World-Data)
