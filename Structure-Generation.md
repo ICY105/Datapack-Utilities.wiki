@@ -25,4 +25,4 @@ scoreboard players operation <my_struct_id> <obj> = out_0 du_data
 execute if score <my_struct_id> <obj> matches 1.. run data modify block -29999999 0 1600 RecordItem.tag.du.struct_reg_<dimension>[0] merge value {biomes:[0,1,2,3],isBlacklist:0b}
 ```
 
-After registering the structure, add a function to function tag `#du:world/struct_gen_[dimension]`. Then, when the score `in_0 du_data` equals the saved reg ID for the custom structure, spawn the structure. Example: `execute if score <my_ore_id> <obj> = in_0 du_data run setblock ~ ~ ~ structure_block{<nbt>}.`
+After registering the structure, add a function to function tag `#du:world/struct_gen_[dimension]`. Then, when the score `in_0 du_data` equals the saved reg ID for the custom structure, spawn the structure. Example: `execute if score <my_struct_id> <obj> = in_0 du_data run setblock ~ ~ ~ structure_block{<nbt>}.`
