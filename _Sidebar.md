@@ -7,6 +7,7 @@
 * [Campfire](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Campfire-Recipes)
 
 ## Player
+* [Player Data](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Player)
 * [Click Detection](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Click-Detection)
 * [Custom Durability](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Durability)
 
