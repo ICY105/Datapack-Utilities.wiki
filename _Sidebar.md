@@ -12,3 +12,4 @@
 
 ## World
 * [Chunk Generation](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Chunk-Generation)
+* [Ore Generation](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Ore-Generation)
