@@ -12,22 +12,6 @@ The player will receive these tags respectively:
 
 Every player has a unique scoreboard id on the objective `du_uuid`. This is derived from the player's UUID and is guaranteed to not change.
 
-### /damage (kinda)
-
-Damages a players by a specific amount. Can set to use or ignore armor.
-
-`/function du:player/add_damage`
-
-in_0 du_data: How much damage to add, to 1 decimal place (200 is 10 hearts).
-
-in_1 du_data: Set to 1 to ignore armor.
-
-# 1.13
-
-### Biome Detection
-
-Players will have a tag `du_<biome>`, where the biome is the string id of the biome. Note that some technical biomes (such as jungle_hills) have been reduced to their primary biome (in this example, jungle). See source code for more details.
-
 # 1.14
 
 ### Player Data Backup
