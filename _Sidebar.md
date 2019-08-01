@@ -1,6 +1,6 @@
 # Datapack Utils
 * [Base](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Base)
-* [Extra Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Extra-Block-Tags)
+* [Extra Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Extra-Tags)
 
 ## NBT Crafting
 * [Crafting Table](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Crafting-Table)
