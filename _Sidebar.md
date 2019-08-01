@@ -11,3 +11,4 @@
 * [Custom Durability](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Durability)
 
 ## World
+* [Chunk Generation](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Chunk-Generation)
