@@ -1,1 +1,0 @@
-Adding the tag `du_nerf:1b` to a tool will prevent it from being used. This is useful for custom items that override vanilla tools, however you don't want the tools to be usable.
