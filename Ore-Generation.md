@@ -32,4 +32,4 @@ execute if score <my_ore_id> <obj> matches 1.. run data modify block -29999999 0
 After registering the ore (which DU uses to figure out where to generate the ore), you need to tell DU what to generate. Add a function to function tag #du:world/ore_gen_<dimension>. Then, when the score in_0 du_data equals the saved reg ID for the custom ore, spawn the ore. Example: execute if score <my_ore_id> <obj> = in_0 du_data run setblock ~ ~ ~ obsidian.
 ```
 
-After registering the structure, add a function to function tag `#du:world/ore_gen_[dimension]`. Then, when the score `in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = in_0 du_data run setblock ~ ~ ~ <custom ore>.`
+After registering the structure, add a function to function tag `#du:world/ore_gen_<dimension>`. Then, when the score `in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = in_0 du_data run setblock ~ ~ ~ <custom ore>.`
