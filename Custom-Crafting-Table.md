@@ -33,6 +33,6 @@ scoreboard players set out_5 du_data 2
 
 
 
-Bellow are the scoreboard/item slot numbers. Scoreboard numbers are for interacting with scoreboard variables, for example the first slot is `in_0` and `out_0`. The item slot number is for making recipes, for example the fist slot is `{Slot:2b,id:"minecraft:stick"}`
+Bellow are the `[scoreboard operation numbers (in_x out_x)]/[item slot numbers (Slot:xB)]`. Scoreboard numbers are for interacting with scoreboard variables, for example the first slot is `in_0` and `out_0`. The item slot number is for making recipes, for example the fist slot is `{Slot:2b,id:"minecraft:stick"}`
 
 ![layout](https://i.imgur.com/b5xNXn6.png)
