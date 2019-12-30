@@ -28,3 +28,7 @@ scoreboard players operation <custom_ore> <obj> = $world.out_0 du_data
 ```
 
 After registering the ore, add a function to function tag `#du:ore_gen_/<dimension>`. Then, when the score `$world.in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = $world.in_0 du_data run setblock ~ ~ ~ <custom ore>.`
+
+### Relevant Code Locations
+* [Ore Gen Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/tags/functions/ore_gen)
+* [Register Function](https://github.com/ImCoolYeah105/Datapack-Utilities/blob/master/data/du/functions/world/registry/register_ore.mcfunction)
