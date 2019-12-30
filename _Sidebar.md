@@ -1,7 +1,8 @@
 # Datapack Utils
 * [Home](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki)
 * [Base](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Base)
-* [Extra Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Extra-Tags)
+* [Block Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Extra-Tags)
+* [Predicates](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Predicates)
 
 ## NBT Crafting
 * [Crafting Table](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Crafting-Table)
