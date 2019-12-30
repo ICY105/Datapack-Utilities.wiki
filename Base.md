@@ -22,5 +22,5 @@ DU has a static loaded region with a shulker box, sign, and jukebox at the follo
 * Shulkerbox: -29999999 0 1601. Used for temporarily copying items into the box for NBT manipulation. Make sure to clear any existing items from the shulker box before using.
 * Sign: -29999999 0 1602. Used for resolving scoreboard data in JSON text so they can be copied into other areas like lore.
 
-## Relevant Code Locations
+### Relevant Code Locations
 [Timers](https://github.com/ImCoolYeah105/Datapack-Utilities/blob/master/data/du/functions/base/base.mcfunction)
