@@ -46,5 +46,5 @@ DU adds the following predicates for your convenience:
 * biome_type/taiga
 * biome_type/the_end
 
-Relevant Code Locations:
+## Relevant Code Locations:
 * [Predicates Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/predicates)
