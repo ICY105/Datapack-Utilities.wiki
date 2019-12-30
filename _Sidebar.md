@@ -6,8 +6,7 @@
 
 ## NBT Crafting
 * [Crafting Table](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Crafting-Table)
-* [Furnaces](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Furnace-Recipes)
-* [Campfire](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Campfire-Recipes)
+* [Furnaces/Campfires](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Furnace-Recipes)
 
 ## Player
 * [Player Data](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Player)
