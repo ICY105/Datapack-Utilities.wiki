@@ -28,16 +28,18 @@ Then set the `$crafting.out_X du_data` score to the needed amount, where x is th
 Example of whole recipe:
 
 ```
-execute if score in_0 du_data matches 0 if score in_2 du_data matches 0 if score in_3 du_data matches 2.. if score in_5 du_data matches 2.. if score in_6 du_data matches 0 if score in_8 du_data matches 0 if block ~ ~ ~ trapped_chest{Items:[{Slot:3b,id:"minecraft:stick"},{Slot:11b,id:"minecraft:stick"},{Slot:12b,id:"minecraft:stick"},{Slot:13b,id:"minecraft:stick"},{Slot:21b,id:"minecraft:stone_slab"}]} run function du:custom_crafter/examples/armor_stand 
+execute if score $crafting.in_0 du_data matches 0 if score $crafting.in_2 du_data matches 0 if score $crafting.in_3 du_data matches 2.. if score $crafting.in_5 du_data matches 2.. if score $crafting.in_6 du_data matches 0 if score $crafting.in_8 du_data matches 0 if block ~ ~ ~ #du:chest-like{Items:[{Slot:3b,id:"minecraft:stick"},{Slot:11b,id:"minecraft:stick"},{Slot:12b,id:"minecraft:stick"},{Slot:13b,id:"minecraft:stick"},{Slot:21b,id:"minecraft:stone_slab"}]} run function du:custom_crafter/examples/armor_stand 
 
 #in sub fucntion
 replaceitem block ~ ~ ~ container.16 minecraft:armor_stand 2
-scoreboard players set out_3 du_data 2
-scoreboard players set out_5 du_data 2
+scoreboard players set $crafting.out_3 du_data 2
+scoreboard players set $crafting.out_5 du_data 2
 ```
-
-
 
 Bellow are the `[scoreboard operation numbers ($crafting.in_x and $crafting.out_x)]/[item slot numbers (Slot:Xb)]`. Scoreboard numbers are for interacting with scoreboard variables, for example the first slot is `$crafting.in_0` and `$crafting.out_0`. The item slot number is for making recipes, for example the fist slot is `{Slot:2b,id:"minecraft:stick"}`
 
 ![layout](https://i.imgur.com/b5xNXn6.png)
+
+### Relevant Code Locations
+[Custom Crafting Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/functions/custom_crafter)
+[Crafting Function Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Crafting-Table/_edit)
