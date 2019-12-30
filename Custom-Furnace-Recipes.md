@@ -17,4 +17,4 @@ If you have a custom furnace (for example, the Electric Furnace from Mechanizati
 ### Relevant Code Locations
 * [Recipe Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/tags/functions/recipes)
 * [Custom Furnace Code Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/functions/custom_furnace)
-*[Custom Campfire Code Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/functions/custom_campfire)
+* [Custom Campfire Code Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/functions/custom_campfire)
