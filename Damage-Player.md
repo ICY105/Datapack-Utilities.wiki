@@ -9,3 +9,7 @@ scoreboard players set $player.in_0 du_data <ignore armor>
 
 function du:player/add_damage
 ```
+
+### Relevant Code Locations
+* [Add Damage Function](https://github.com/ImCoolYeah105/Datapack-Utilities/blob/master/data/du/functions/player/add_damage.mcfunction)
+* [Process Damage Function](https://github.com/ImCoolYeah105/Datapack-Utilities/blob/master/data/du/functions/player/damage.mcfunction)
