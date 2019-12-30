@@ -52,3 +52,7 @@
 * #du:tameable
 * #du:undead
 * #du:zombies
+
+## Relevant Code Locations:
+* [Block Tags Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/tags/blocks)
+* [Entity Tags Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/tags/entity_types)
