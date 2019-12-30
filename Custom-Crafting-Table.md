@@ -4,21 +4,26 @@ The Datapack Utils custom crafting table API has a few advantages over others of
 * Output quantity is dynamically set proportional to amount of ingredients for fast crafting
 
 ## How to Set Up a Custom Table
-Datapack utils does not add its own table block- mostly because it doesn't have a resourcepack. In order to create one, summon an entity with the tag `du_crafter` at the location of a chest-like block (chest, barrel, shulkerbox, etc). You can modify this entity however you like, for example having it wear a custom model. You can also modify the trapped chest. Any slots not used for crafting will be filled with gray stained glass panes, however you can change these items to whatever you like, for example if you want to set up a custom GUI.
+Datapack utils does not add its own table block- mostly because it doesn't have a resourcepack. Instead, you need to create your own. Summon an entity with the tag `du_crafter` at the location of a chest-like block (chest, barrel, shulkerbox, etc). 
 
-The next step is to create the function tag `du:recipes` and add your recipe function(s) to it. Note: do to this implementation, any table that extends this API will be able to craft all recipes added by all datapacks that also extends this API, so try to make unique recipes to avoid conflicts.
+You can modify the marker entity however you like, for example having an armor stand wear a custom model. Any slots not used for crafting will be filled with gray stained glass panes. If you want to fill the unused slots with your own items, for example to add a custom UI texture, give the items the tag `du_gui:1b` (ie. `give @s stick{du_gui:1b}`).
+
+The next step is to create the function tag `du:recipes/crafting` and add your recipe function(s) to it. Note: do to this implementation, all custom tables can craft all custom recipes- even from other datapacks.
 
 Creating recipes is roughly the same as dropper based crafting with a one key differences: leave out the `Count` NBT tag, and instead use provided scoreboard values for checking count when needed. If the check is successful, replaceitem your output in slot 16.
 
-Example recipe: `execute if score in_4 du_data matches 0 if block ~ ~ ~ trapped_chest{Items:[{Slot:2b,id:"minecraft:cobblestone"},{Slot:3b,id:"minecraft:cobblestone"},{Slot:4b,id:"minecraft:cobblestone"},{Slot:11b,id:"minecraft:cobblestone"},{Slot:13b,id:"minecraft:cobblestone"},{Slot:20b,id:"minecraft:cobblestone"},{Slot:21b,id:"minecraft:cobblestone"},{Slot:22b,id:"minecraft:cobblestone"}]} run replaceitem block ~ ~ ~ container.16 furnace 1`
+Example recipe: 
+```
+execute if score $crafting.in_4 du_data matches 0 if block ~ ~ ~ #du:chest-like{Items:[{Slot:2b,id:"minecraft:cobblestone"},{Slot:3b,id:"minecraft:cobblestone"},{Slot:4b,id:"minecraft:cobblestone"},{Slot:11b,id:"minecraft:cobblestone"},{Slot:13b,id:"minecraft:cobblestone"},{Slot:20b,id:"minecraft:cobblestone"},{Slot:21b,id:"minecraft:cobblestone"},{Slot:22b,id:"minecraft:cobblestone"}]} run replaceitem block ~ ~ ~ container.16 furnace 1
+```
 
-Note the check for `in_4 du_data` being 0. This verifies that the center slot is empty.
+Note the check for `$crafting.in_4 du_data` being 0. This verifies that the center slot is empty.
 
 In order to make a slot consume multiple ingredients, first check that the slot has enough using scoreboards.
 
-For example: `execute if score in_0 du_data matches 2.. if block...`
+For example: `execute if score $crafting.in_0 du_data matches 2.. if block...`
 
-Then set the `out_X du_data` score to the needed amount, where x is the slot number.
+Then set the `$crafting.out_X du_data` score to the needed amount, where x is the slot number.
 
 Example of whole recipe:
 
@@ -33,6 +38,6 @@ scoreboard players set out_5 du_data 2
 
 
 
-Bellow are the `[scoreboard operation numbers (in_x out_x)]/[item slot numbers (Slot:xB)]`. Scoreboard numbers are for interacting with scoreboard variables, for example the first slot is `in_0` and `out_0`. The item slot number is for making recipes, for example the fist slot is `{Slot:2b,id:"minecraft:stick"}`
+Bellow are the `[scoreboard operation numbers ($crafting.in_x and $crafting.out_x)]/[item slot numbers (Slot:Xb)]`. Scoreboard numbers are for interacting with scoreboard variables, for example the first slot is `$crafting.in_0` and `$crafting.out_0`. The item slot number is for making recipes, for example the fist slot is `{Slot:2b,id:"minecraft:stick"}`
 
 ![layout](https://i.imgur.com/b5xNXn6.png)
