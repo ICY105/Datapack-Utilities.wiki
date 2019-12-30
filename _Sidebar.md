@@ -1,7 +1,7 @@
 # Datapack Utils
 * [Home](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki)
 * [Base](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Base)
-* [Block Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Extra-Tags)
+* [Entity/Block Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Extra-Tags)
 * [Predicates](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Predicates)
 
 ## NBT Crafting
