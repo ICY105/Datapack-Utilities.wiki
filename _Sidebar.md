@@ -15,7 +15,7 @@
 * [Damage Player](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Damage-Player)
 
 ## World
-* [World Data](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/World-Data)
+* [Get Redstone Power](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Redstone-Power)
 * [Chunk Generation](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Chunk-Generation)
 * [Ore Generation](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Ore-Generation)
 * [Structure Generation](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Structure-Generation)
