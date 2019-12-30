@@ -12,4 +12,4 @@ Before getting started make sure you are familiar with the following:
 
 Datapack Utils uses [Lantern Load](https://github.com/LanternMC/Load) to control load order of its dependents. It is _highly_ recommended to use Lantern Load in your datapack if you are using DU as a dependency. Add your datapack's load function to Lantern Load's `post_load.json` function tag.
 
-DU uses the scoreboard `$du.ver load` to store version in the format XX.XX.XX.XX: for example, 1020304 is version 1.2.3d. You can check this score to enforce a min/max version of DU is used.
+DU uses the scoreboard `$du.ver load` to store version in the format XX.XX.XX.XX: for example, 12345678 is version 12.34.56.78 (usually the last number (78) is denoted with a letter). You can check this score to enforce a min/max version of DU is used.
