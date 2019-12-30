@@ -41,5 +41,5 @@ Bellow are the `[scoreboard operation numbers ($crafting.in_x and $crafting.out_
 ![layout](https://i.imgur.com/b5xNXn6.png)
 
 ### Relevant Code Locations
-[Custom Crafting Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/functions/custom_crafter)
-[Crafting Function Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Crafting-Table/_edit)
+* [Custom Crafting Folder](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/functions/custom_crafter)
+* [Crafting Function Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Crafting-Table/_edit)
