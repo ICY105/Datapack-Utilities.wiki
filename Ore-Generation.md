@@ -4,19 +4,19 @@ Here is example code for registering an ore. Copy/paste this for each ore you wa
 ## All of these scores need to be set within the specified ranges.
 
 # minimum y value to generate at
-scoreboard players set in_0 du_data 0
+scoreboard players set $world.in_0 du_data 0
 # maximum y value to generate at
-scoreboard players set in_1 du_data 64
+scoreboard players set $world.in_1 du_data 64
 # minimum number of veins to generate
-scoreboard players set in_2 du_data 4
+scoreboard players set $world.in_2 du_data 4
 # maximum number of veins to generate
-scoreboard players set in_3 du_data 4
+scoreboard players set $world.in_3 du_data 4
 # minimum number of ores per vein
-scoreboard players set in_4 du_data 2
+scoreboard players set $world.in_4 du_data 2
 # maximum number of ores per vein
-scoreboard players set in_5 du_data 8
+scoreboard players set $world.in_5 du_data 8
 # [-1,1]: dimension ID
-scoreboard players set in_6 du_data 0
+scoreboard players set $world.in_6 du_data 0
 
 # Optional: add this line to adjust biome whitelist/blacklist
 data merge storage du:temp {object:{biomes:[#,#,#,...],isBlacklist:0b}}
