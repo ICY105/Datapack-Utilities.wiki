@@ -15,11 +15,12 @@ scoreboard players set $world.in_3 du_data 4
 scoreboard players set $world.in_4 du_data 2
 # maximum number of ores per vein
 scoreboard players set $world.in_5 du_data 8
-# [-1,1]: dimension ID
+# ignore placement restrictions (normally ores are only placed in stone- if you want it to generate in say sand, set this to 1 and check for sand manually).
 scoreboard players set $world.in_6 du_data 0
 
-# Optional: add this line to adjust biome whitelist/blacklist
-data merge storage du:temp {object:{biomes:[#,#,#,...],isBlacklist:0b}}
+# Optional: add this line to adjust dimension and/or biome whitelist/blacklist
+# Defaults to overworld and no biome restrictions
+# data merge storage du:temp {object:{dimension:"minecraft:overworld",biomes:["biome_1","biome_2",...],isBlacklist:0b}}
 
 #Call Registry Function
 function du:world/registry/register_ore
@@ -27,7 +28,7 @@ function du:world/registry/register_ore
 scoreboard players operation <custom_ore> <obj> = $world.out_0 du_data
 ```
 
-After registering the ore, add a function to function tag `#du:ore_gen_/<dimension>`. Then, when the score `$world.in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = $world.in_0 du_data run setblock ~ ~ ~ <custom ore>.`
+After registering the ore, extend the function tag `#du:generation/ores`. Then, when the score `$world.in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = $world.in_0 du_data run setblock ~ ~ ~ <custom ore>.`
 
 ### Relevant Code Locations
 * [Ore Gen Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/tags/functions/ore_gen)
