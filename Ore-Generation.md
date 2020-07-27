@@ -28,7 +28,7 @@ function du:world/registry/register_ore
 scoreboard players operation <custom_ore> <obj> = $world.out_0 du_data
 ```
 
-After registering the ore, extend the function tag `#du:generation/ores`. Then, when the score `$world.in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = $world.in_0 du_data run setblock ~ ~ ~ <custom ore>.`
+After registering the ore, extend the function tag `#du:generation/ore`. Then, when the score `$world.in_0 du_data` equals the saved reg ID for the custom ore, spawn the ore. Example: `execute if score <my_ore_id> <obj> = $world.in_0 du_data run setblock ~ ~ ~ <custom ore>.`
 
 ### Relevant Code Locations
 * [Ore Gen Tags](https://github.com/ImCoolYeah105/Datapack-Utilities/tree/master/data/du/tags/functions/ore_gen)
