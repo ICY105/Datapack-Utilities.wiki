@@ -20,7 +20,7 @@ function du:world/registry/register_struct
 scoreboard players operation <my_struct_id> <obj> = $world.out_0 du_data
 ```
 
-After registering the structure, add a function to function tag `#du:generation/structures`. Then, when the score `$world.in_0 du_data` equals the saved reg ID for the custom ore, spawn the structure. Example: `execute if score <my_struct_id> <obj> = $world.in_0 du_data run setblock ~ ~ ~ structure_block{...}.`
+After registering the structure, add a function to function tag `#du:generation/structure`. Then, when the score `$world.in_0 du_data` equals the saved reg ID for the custom ore, spawn the structure. Example: `execute if score <my_struct_id> <obj> = $world.in_0 du_data run setblock ~ ~ ~ structure_block{...}.`
 
 Notes on structure generation:
 * It is recommend to have the total combined weight of all your structures for a size + dimension category equal 1000 (or less if you want them to be rarer).
