@@ -1,3 +1,5 @@
+**Note:** before starting, it is _highly_ recommend you create- or at least know how to create- a simple dropper based custom crafting table. DU's table is essentially an extension of this system, and using the API will be much more straight forward if you are familiar with dropper based crafting.
+
 The Datapack Utils custom crafting table API has a few advantages over others of its kind:
 * Accepts any item, including NBT data
 * Configurable cost amounts for each item
