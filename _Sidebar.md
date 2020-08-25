@@ -14,7 +14,7 @@
 * [Custom Durability](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Custom-Durability)
 
 ## Entity
-* [Damage Entity](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Damage-Player)
+* [Damage Entity](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Damage-Entity)
 
 ## World
 * [Get Redstone Power](https://github.com/ImCoolYeah105/Datapack-Utilities/wiki/Redstone-Power)
