@@ -9,7 +9,7 @@ The Datapack Utils custom crafting table API has a few advantages over others of
 ## How to Set Up a Custom Table
 Datapack utils does not add its own table block- mostly because it doesn't have a resourcepack. Instead, you need to create your own. Summon an entity with the tag `du_crafter` at the location of a chest-like block (chest, barrel, shulkerbox, etc). 
 
-You can modify the marker entity however you like, for example having an armor stand wear a custom model. Any slots not used for crafting will be filled with gray stained glass panes. If you want to fill the unused slots with your own items, for example to add a custom UI texture, give the items the tag `du_gui:1b` (ie. `replaceitem block ~ ~ ~ container.0 structure_block{CustomModelData:<some UI texture>}`).
+You can modify the marker entity however you like, for example having an armor stand wear a custom model. Any slots not used for crafting will be filled with gray stained glass panes. If you want to fill the unused slots with your own items, for example to add a custom UI texture, give the items the tag `du_gui:1b` (ie. `replaceitem block ~ ~ ~ container.0 structure_block{CustomModelData:<some UI texture>,du_gui:1b}`).
 
 The next step is to create the function tag `du:recipes/crafting` and add your recipe function(s) to it. Note: do to this implementation, all custom tables can craft all custom recipes- even from other datapacks.
 
