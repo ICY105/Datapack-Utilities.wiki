@@ -6,7 +6,7 @@ Then, extend the function tag `#du:recipes/<furnace/smoker/blast_furnace/campfir
 For furnaces: 
 execute if score $crafting.in_0 du_data matches <item smelt id> run replaceitem block ~ ~ ~ container.2 <output>{<nbt>}
 For campfires: 
-`execute if score $crafting.in_0 du_data matches <item smelt id> run summon item ~ ~ ~ {<item>}`
+execute if score $crafting.in_0 du_data matches <item smelt id> run summon item ~ ~ ~ {<item>}
 ```
 
 Note that this system only supports custom items with the special tag, and currently cannot be used to add recipes for other items (i.e. normal minecraft tools). This is to prevent lag, and will most likely not change.
