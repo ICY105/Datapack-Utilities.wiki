@@ -14,7 +14,7 @@ scoreboard players set $world.in_2 du_data 1
 # Defaults to overworld and no biome restrictions
 # data merge storage du:temp {object:{dimension:"minecraft:overworld",biomes:["biome_1","biome_2",...],isBlacklist:0b}}
 
-# Returns -1 if registering ore failed. Otherwise, returns generated structure registry ID.
+# Returns -1 if registering structure failed. Otherwise, returns generated structure registry ID.
 function du:world/registry/register_struct
 # Keep track of this number in a scoreboard value. 
 scoreboard players operation <my_struct_id> <obj> = $world.out_0 du_data
